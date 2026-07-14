@@ -1,0 +1,6 @@
+population,p_value,significant
+b_cell,0.055748,No
+cd8_t_cell,0.639199,No
+cd4_t_cell,0.013407,Yes
+nk_cell,0.12106,No
+monocyte,0.163509,No
